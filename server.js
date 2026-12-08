@@ -15,7 +15,7 @@ const TABLE = "queue_tokens";
 
 // 1. Test server
 app.get("/", (req, res) => {
-    res.send("QueueEase Server is Running!");
+    res.sendFile(__dirname + "/index.html");
 });
 
 // 2. Get all tokens
