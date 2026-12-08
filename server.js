@@ -13,7 +13,7 @@ app.use(express.static(__dirname));
 
 const TABLE = "queue_tokens";
 
-// 1. Test server
+
 app.get("/", (req, res) => {
     res.sendFile(__dirname + "/index.html");
 });
